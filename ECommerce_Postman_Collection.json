@@ -1,0 +1,418 @@
+{
+  "info": {
+    "name": "ECommerce API Full",
+    "_postman_id": "ecommerce-api-full-001",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Auth/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n\"email\":\"\",\n\"password\":\"\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Auth"
+          }
+        },
+        {
+          "name": "Confirm Email",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Auth/confirm-email"
+          }
+        },
+        {
+          "name": "Resend Confirm Email",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Auth/resend-confirm-email"
+          }
+        },
+        {
+          "name": "Refresh Token",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Auth/refresh"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cart",
+      "item": [
+        {
+          "name": "Get Cart",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Cart/USER_ID"
+          }
+        },
+        {
+          "name": "Add Item",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Cart/USER_ID"
+          }
+        },
+        {
+          "name": "Update Cart Item",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Cart/USER_ID/update/1"
+          }
+        },
+        {
+          "name": "Delete Cart Item",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "https://localhost:7177/Cart/USER_ID/delete/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Category",
+      "item": [
+        {
+          "name": "Get Categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Category"
+          }
+        },
+        {
+          "name": "Get Category By Id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Category/1"
+          }
+        },
+        {
+          "name": "Add Category",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Category"
+          }
+        },
+        {
+          "name": "Update Category",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Category/1/update"
+          }
+        },
+        {
+          "name": "Toggle Category Status",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Category/1/toggle-status"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Checkout",
+      "item": [
+        {
+          "name": "Create Checkout Session",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/CheckOut/1"
+          }
+        },
+        {
+          "name": "Retrieve Checkout Session",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/CheckOut/retrieve/1"
+          }
+        },
+        {
+          "name": "Expire Checkout Session",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/CheckOut/expire/SESSION_ID"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orders",
+      "item": [
+        {
+          "name": "Create Order",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Order/USER_ID"
+          }
+        },
+        {
+          "name": "Get Order",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Order/1"
+          }
+        },
+        {
+          "name": "Cancel Order",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Order/1/cancel"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Products",
+      "item": [
+        {
+          "name": "Add Product",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Product"
+          }
+        },
+        {
+          "name": "Get Products",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Product"
+          }
+        },
+        {
+          "name": "Get Product By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Product/1"
+          }
+        },
+        {
+          "name": "Upload Product Image",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Product/1/upload-image"
+          }
+        },
+        {
+          "name": "Delete Product Image",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "https://localhost:7177/Product/1/delete-image"
+          }
+        },
+        {
+          "name": "Update Product",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Product/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ratings",
+      "item": [
+        {
+          "name": "Add Rating",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/api/Ratings/1"
+          }
+        },
+        {
+          "name": "Get Rating Count + Average",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/api/Ratings/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Roles",
+      "item": [
+        {
+          "name": "Get Roles",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Roles"
+          }
+        },
+        {
+          "name": "Get Role",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Roles/1"
+          }
+        },
+        {
+          "name": "Add Role",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Roles"
+          }
+        },
+        {
+          "name": "Update Role",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Roles/1"
+          }
+        },
+        {
+          "name": "Toggle Role Status",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Roles/1/toggle-status"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Add User",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Users"
+          }
+        },
+        {
+          "name": "Get Users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Users"
+          }
+        },
+        {
+          "name": "Get User",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Users/1"
+          }
+        },
+        {
+          "name": "Update User",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Users/1"
+          }
+        },
+        {
+          "name": "Update User Profile",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Users/1/update-profile"
+          }
+        },
+        {
+          "name": "Toggle Status",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Users/1/toggle-status"
+          }
+        },
+        {
+          "name": "Unlock User",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "https://localhost:7177/Users/1/unlock"
+          }
+        },
+        {
+          "name": "Add Address",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Users/1/add-address"
+          }
+        },
+        {
+          "name": "Get Profile",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "https://localhost:7177/Users/1/get-profile"
+          }
+        },
+        {
+          "name": "Upload Image Profile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "https://localhost:7177/Users/1/upload-image"
+          }
+        },
+        {
+          "name": "Delete Image Profile",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "https://localhost:7177/Users/1/delete-image"
+          }
+        },
+        {
+          "name": "Delete User Address",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "https://localhost:7177/Users/1/1"
+          }
+        }
+      ]
+    }
+  ]
+}
